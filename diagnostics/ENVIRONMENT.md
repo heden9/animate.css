@@ -28,6 +28,35 @@
 - `systemd-detect-virt`: docker
 - `/proc/1/cgroup`:
   - `0::/`
+- `/.dockerenv`: present
+
+## Cgroup Details
+
+- `/proc/self/cgroup`:
+  - `0::/`
+- `/sys/fs/cgroup/cgroup.controllers`:
+  - `cpuset cpu io memory hugetlb pids`
+- `/sys/fs/cgroup/cgroup.type`:
+  - `domain`
+- `mount | rg cgroup`:
+  - `cgroup2 on /sys/fs/cgroup type cgroup2 (ro,nosuid,nodev,noexec,relatime,nsdelegate,memory_recursiveprot)`
+
+## Permissions / Privileges
+
+- `umask`: 0022
+- `/proc/self/uid_map`:
+  - `0 0 4294967295`
+- `/proc/self/gid_map`:
+  - `0 0 4294967295`
+- `/proc/self/status` (UID/GID & capabilities):
+  - `Uid: 0 0 0 0`
+  - `Gid: 0 0 0 0`
+  - `Groups: 0`
+  - `CapInh: 0000000000000000`
+  - `CapPrm: 00000000a80425fb`
+  - `CapEff: 00000000a80425fb`
+  - `CapBnd: 00000000a80425fb`
+  - `CapAmb: 0000000000000000`
 
 ## Disk
 
