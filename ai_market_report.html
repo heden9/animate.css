@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>全球AI行业市场增长数据分析报告 (2022-2024)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    <style type="text/tailwindcss">
+        @layer base {
+            body {
+                font-family: 'Noto Sans SC', sans-serif;
+                background: #0a0a0f;
+                color: #ffffff;
+            }
+            .font-tech {
+                font-family: 'Orbitron', sans-serif;
+            }
+        }
+        @layer components {
+            .slide {
+                @apply min-h-screen w-full flex flex-col justify-center px-8 py-12 relative overflow-hidden;
+            }
+            .gradient-text {
+                @apply bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-600;
+            }
+            .glass-card {
+                @apply bg-white/5 backdrop-blur-lg border border-white/10 rounded-2xl p-6;
+            }
+            .neon-glow {
+                box-shadow: 0 0 20px rgba(6, 182, 212, 0.3), 0 0 40px rgba(139, 92, 246, 0.2);
+            }
+            .data-card {
+                @apply bg-gradient-to-br from-slate-800/50 to-slate-900/50 border border-cyan-500/20 rounded-xl p-6 hover:border-cyan-400/50 transition-all duration-300;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-slate-950 via-slate-900 to-indigo-950">
+    
+    <!-- Slide 1: Cover -->
+    <section class="slide" id="slide-1">
+        <div class="absolute inset-0 overflow-hidden">
+            <div class="absolute top-0 left-0 w-full h-full">
+                <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-cyan-500/20 rounded-full blur-3xl animate-pulse"></div>
+                <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-purple-500/20 rounded-full blur-3xl animate-pulse" style="animation-delay: 1s;"></div>
+                <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-blue-500/10 rounded-full blur-3xl"></div>
+            </div>
+            <div class="absolute inset-0" style="background-image: radial-gradient(circle at 2px 2px, rgba(255,255,255,0.05) 1px, transparent 0); background-size: 40px 40px;"></div>
+        </div>
+        
+        <div class="relative z-10 max-w-6xl mx-auto text-center">
+            <div class="inline-block mb-6 px-4 py-2 rounded-full bg-cyan-500/10 border border-cyan-400/30 text-cyan-400 text-sm font-medium tracking-wider">
+                MARKET INTELLIGENCE REPORT
+            </div>
+            <h1 class="text-6xl md:text-8xl font-black mb-6 leading-tight">
+                <span class="gradient-text font-tech">AI INDUSTRY</span><br>
+                <span class="text-white">全球人工智能行业</span><br>
+                <span class="text-4xl md:text-5xl font-light text-slate-400">市场增长数据分析</span>
+            </h1>
+            <div class="flex items-center justify-center gap-8 mt-12 text-slate-400">
+                <div class="flex items-center gap-2">
+                    <svg class="w-5 h-5 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                    <span>2022 - 2024</span>
+                </div>
+                <div class="w-px h-6 bg-slate-600"></div>
+                <div class="flex items-center gap-2">
+                    <svg class="w-5 h-5 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+                    <span>数据驱动洞察</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 2: Executive Summary -->
+    <section class="slide" id="slide-2">
+        <div class="max-w-7xl mx-auto w-full">
+            <div class="mb-12">
+                <h2 class="text-4xl font-bold mb-4">核心发现</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-cyan-400 to-purple-500 rounded-full"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+                <div class="data-card neon-glow">
+                    <div class="text-cyan-400 text-sm font-medium mb-2">2024年全球AI投资</div>
+                    <div class="text-4xl font-bold font-tech text-white mb-2">$2,523亿</div>
+                    <div class="text-green-400 text-sm flex items-center gap-1">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
+                        同比增长 25.5%
+                    </div>
+                    <div class="text-slate-500 text-xs mt-3">数据来源: 斯坦福HAI 2025 AI Index</div>
+                </div>
+                
+                <div class="data-card">
+                    <div class="text-purple-400 text-sm font-medium mb-2">全球AI企业数量</div>
+                    <div class="text-4xl font-bold font-tech text-white mb-2">30,000+</div>
+                    <div class="text-slate-400 text-sm">美国占34%，中国占15%</div>
+                    <div class="text-slate-500 text-xs mt-3">数据来源: 中国信通院 2024</div>
+                </div>
+                
+                <div class="data-card">
+                    <div class="text-pink-400 text-sm font-medium mb-2">生成式AI投资</div>
+                    <div class="text-4xl font-bold font-tech text-white mb-2">$339亿</div>
+                    <div class="text-green-400 text-sm flex items-center gap-1">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
+                        同比增长 18.7%
+                    </div>
+                    <div class="text-slate-500 text-xs mt-3">数据来源: S&P Global 2024</div>
+                </div>
+                
+                <div class="data-card">
+                    <div class="text-amber-400 text-sm font-medium mb-2">中国AI产业规模</div>
+                    <div class="text-4xl font-bold font-tech text-white mb-2">9,000亿</div>
+                    <div class="text-slate-400 text-sm">人民币，同比增长24%</div>
+                    <div class="text-slate-500 text-xs mt-3">数据来源: 中国信通院 2024</div>
+                </div>
+            </div>
+            
+            <div class="glass-card">
+                <h3 class="text-xl font-semibold mb-4 text-cyan-400">关键趋势洞察</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="flex items-start gap-3">
+                        <div class="w-8 h-8 rounded-lg bg-cyan-500/20 flex items-center justify-center flex-shrink-0">
+                            <span class="text-cyan-400 font-bold">01</span>
+                        </div>
+                        <div>
+                            <h4 class="font-medium mb-1">投资热度持续攀升</h4>
+                            <p class="text-slate-400 text-sm">全球AI投资在过去十年增长近13倍，2024年私人投资增长44.5%</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="w-8 h-8 rounded-lg bg-purple-500/20 flex items-center justify-center flex-shrink-0">
+                            <span class="text-purple-400 font-bold">02</span>
+                        </div>
+                        <div>
+                            <h4 class="font-medium mb-1">中美技术差距缩小</h4>
+                            <p class="text-slate-400 text-sm">中国AI模型性能快速追赶，与美国顶尖模型差距从9.26%缩小至1.7%</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="w-8 h-8 rounded-lg bg-pink-500/20 flex items-center justify-center flex-shrink-0">
+                            <span class="text-pink-400 font-bold">03</span>
+                        </div>
+                        <div>
+                            <h4 class="font-medium mb-1">生成式AI成为主流</h4>
+                            <p class="text-slate-400 text-sm">AIGC领域融资占比达56%，多模态技术成为标配</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 3: Investment Scale -->
+    <section class="slide" id="slide-3">
+        <div class="max-w-7xl mx-auto w-full">
+            <div class="mb-8">
+                <h2 class="text-4xl font-bold mb-4">全球AI投资规模趋势</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-cyan-400 to-purple-500 rounded-full mb-4"></div>
+                <p class="text-slate-400">2022-2024年全球AI投资呈现强劲增长态势</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="glass-card">
+                    <h3 class="text-lg font-semibold mb-4 text-cyan-400">全球AI投资总额变化 (十亿美元)</h3>
+                    <canvas id="investmentChart" height="280"></canvas>
+                    <div class="text-slate-500 text-xs mt-4">数据来源: Stanford HAI AI Index Report 2025</div>
+                </div>
+                
+                <div class="glass-card">
+                    <h3 class="text-lg font-semibold mb-4 text-purple-400">各国私人AI投资对比 (2024)</h3>
+                    <canvas id="countryChart" height="280"></canvas>
+                    <div class="text-slate-500 text-xs mt-4">数据来源: Stanford HAI AI Index Report 2025</div>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
+                <div class="data-card">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center">
+                            <svg class="w-5 h-5 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        </div>
+                        <span class="font-medium">美国</span>
+                    </div>
+                    <div class="text-3xl font-bold font-tech text-white">$1,091亿</div>
+                    <div class="text-slate-400 text-sm mt-2">全球占比43%，私人投资增长44.5%</div>
+                </div>
+                
+                <div class="data-card">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-10 h-10 rounded-full bg-red-500/20 flex items-center justify-center">
+                            <svg class="w-5 h-5 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        </div>
+                        <span class="font-medium">中国</span>
+                    </div>
+                    <div class="text-3xl font-bold font-tech text-white">$93亿</div>
+                    <div class="text-slate-400 text-sm mt-2">全球占比3.7%，约为美国的1/12</div>
+                </div>
+                
+                <div class="data-card">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center">
+                            <svg class="w-5 h-5 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        </div>
+                        <span class="font-medium">英国</span>
+                    </div>
+                    <div class="text-3xl font-bold font-tech text-white">$45亿</div>
+                    <div class="text-slate-400 text-sm mt-2">欧洲AI投资领导者</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 4: Enterprise Distribution -->
+    <section class="slide" id="slide-4">
+        <div class="max-w-7xl mx-auto w-full">
+            <div class="mb-8">
+                <h2 class="text-4xl font-bold mb-4">全球AI企业分布格局</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-cyan-400 to-purple-500 rounded-full mb-4"></div>
+                <p class="text-slate-400">全球近3万家AI企业，中美主导格局明显</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+                <div class="glass-card">
+                    <h3 class="text-lg font-semibold mb-4 text-cyan-400">全球AI企业数量分布</h3>
+                    <canvas id="enterpriseChart" height="300"></canvas>
+                    <div class="text-slate-500 text-xs mt-4">数据来源: 中国信通院《2024全球数字经济白皮书》</div>
+                </div>
+                
+                <div class="glass-card">
+                    <h3 class="text-lg font-semibold mb-4 text-purple-400">AI独角兽企业分布 (2024Q1)</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between p-4 bg-slate-800/50 rounded-xl">
+                            <div class="flex items-center gap-3">
+                                <div class="w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center text-2xl">🇺🇸</div>
+                                <div>
+                                    <div class="font-medium">美国</div>
+                                    <div class="text-slate-400 text-sm">AI独角兽企业</div>
+                                </div>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-2xl font-bold font-tech text-blue-400">120家</div>
+                                <div class="text-slate-400 text-sm">占比51%</div>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center justify-between p-4 bg-slate-800/50 rounded-xl">
+                            <div class="flex items-center gap-3">
+                                <div class="w-12 h-12 rounded-full bg-red-500/20 flex items-center justify-center text-2xl">🇨🇳</div>
+                                <div>
+                                    <div class="font-medium">中国</div>
+                                    <div class="text-slate-400 text-sm">AI独角兽企业</div>
+                                </div>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-2xl font-bold font-tech text-red-400">71家</div>
+                                <div class="text-slate-400 text-sm">占比30%</div>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center justify-between p-4 bg-slate-800/50 rounded-xl">
+                            <div class="flex items-center gap-3">
+                                <div class="w-12 h-12 rounded-full bg-purple-500/20 flex items-center justify-center text-2xl">🌍</div>
+                                <div>
+                                    <div class="font-medium">其他国家和地区</div>
+                                    <div class="text-slate-400 text-sm">AI独角兽企业</div>
+                                </div>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-2xl font-bold font-tech text-purple-400">43家</div>
+                                <div class="text-slate-400 text-sm">占比19%</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-slate-500 text-xs mt-4">数据来源: 中国信通院《2024全球数字经济白皮书》</div>
+                </div>
+            </div>
+            
+            <div class="glass-card">
+                <h3 class="text-lg font-semibold mb-4 text-amber-400">中国AI企业区域分布特点</h3>
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                    <div class="text-center p-4 bg-slate-800/30 rounded-xl">
+                        <div class="text-3xl mb-2">🏢</div>
+                        <div class="font-medium text-cyan-400">北京</div>
+                        <div class="text-slate-400 text-sm">AI大模型研发重镇</div>
+                    </div>
+                    <div class="text-center p-4 bg-slate-800/30 rounded-xl">
+                        <div class="text-3xl mb-2">🏙️</div>
+                        <div class="font-medium text-purple-400">上海</div>
+                        <div class="text-slate-400 text-sm">AI芯片与金融科技</div>
+                    </div>
+                    <div class="text-center p-4 bg-slate-800/30 rounded-xl">
+                        <div class="text-3xl mb-2">🤖</div>
+                        <div class="font-medium text-pink-400">深圳</div>
+                        <div class="text-slate-400 text-sm">智能机器人与硬件</div>
+                    </div>
+                    <div class="text-center p-4 bg-slate-800/30 rounded-xl">
+                        <div class="text-3xl mb-2">💊</div>
+                        <div class="font-medium text-green-400">杭州</div>
+                        <div class="text-slate-400 text-sm">AI医疗与电商</div>
+                    </div>
+                </div>
+                <div class="text-slate-500 text-xs mt-4">数据来源: 《2025人工智能发展白皮书》</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 5: Technology Trends -->
+    <section class="slide" id="slide-5">
+        <div class="max-w-7xl mx-auto w-full">
+            <div class="mb-8">
+                <h2 class="text-4xl font-bold mb-4">AI技术方向发展趋势</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-cyan-400 to-purple-500 rounded-full mb-4"></div>
+                <p class="text-slate-400">从Transformer到多模态，技术架构持续演进</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
+                <div class="glass-card lg:col-span-2">
+                    <h3 class="text-lg font-semibold mb-4 text-cyan-400">生成式AI投资增长趋势</h3>
+                    <canvas id="genaiChart" height="220"></canvas>
+                    <div class="text-slate-500 text-xs mt-4">数据来源: S&P Global Market Intelligence 2024</div>
+                </div>
+                
+                <div class="space-y-4">
+                    <div class="data-card">
+                        <div class="text-cyan-400 text-sm font-medium mb-2">大模型架构创新</div>
+                        <div class="text-white font-medium mb-2">Transformer主导地位受挑战</div>
+                        <ul class="text-slate-400 text-sm space-y-1">
+                            <li>• RWKV (类RNN模型)</li>
+                            <li>• Mamba (状态空间模型)</li>
+                            <li>• RetNet (多尺度保持机制)</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="data-card">
+                        <div class="text-purple-400 text-sm font-medium mb-2">Scaling Law演进</div>
+                        <div class="text-white font-medium mb-2">从参数规模到推理能力</div>
+                        <ul class="text-slate-400 text-sm space-y-1">
+                            <li>• 后训练比重增加</li>
+                            <li>• 模仿学习+强化学习</li>
+                            <li>• 推理成本大幅下降</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                <div class="glass-card text-center p-6">
+                    <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-gradient-to-br from-cyan-500/20 to-blue-500/20 flex items-center justify-center">
+                        <svg class="w-8 h-8 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                    </div>
+                    <h4 class="font-medium mb-2">多模态融合</h4>
+                    <p class="text-slate-400 text-sm">文本、图像、音频、视频深度融合成为标配</p>
+                </div>
+                
+                <div class="glass-card text-center p-6">
+                    <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-gradient-to-br from-purple-500/20 to-pink-500/20 flex items-center justify-center">
+                        <svg class="w-8 h-8 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path></svg>
+                    </div>
+                    <h4 class="font-medium mb-2">AI Agent</h4>
+                    <p class="text-slate-400 text-sm">智能体技术席卷各行业，自动化能力大幅提升</p>
+                </div>
+                
+                <div class="glass-card text-center p-6">
+                    <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-gradient-to-br from-amber-500/20 to-orange-500/20 flex items-center justify-center">
+                        <svg class="w-8 h-8 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 10l-2 1m0 0l-2-1m2 1v2.5M20 7l-2 1m2-1l-2-1m2 1v2.5M14 4l-2-1-2 1M4 7l2-1M4 7l2 1M4 7v2.5M12 21l-2-1m2 1l2-1m-2 1v-2.5M6 18l-2-1v-2.5M18 18l2-1v-2.5"></path></svg>
+                    </div>
+                    <h4 class="font-medium mb-2">具身智能</h4>
+                    <p class="text-slate-400 text-sm">机器人与AI结合，工业机器人安装量激增</p>
+                </div>
+                
+                <div class="glass-card text-center p-6">
+                    <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-gradient-to-br from-green-500/20 to-emerald-500/20 flex items-center justify-center">
+                        <svg class="w-8 h-8 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
+                    </div>
+                    <h4 class="font-medium mb-2">边缘AI</h4>
+                    <p class="text-slate-400 text-sm">模型小型化推动端侧部署，隐私与效率兼顾</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 6: Application Areas -->
+    <section class="slide" id="slide-6">
+        <div class="max-w-7xl mx-auto w-full">
+            <div class="mb-8">
+                <h2 class="text-4xl font-bold mb-4">AI主要应用领域市场分析</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-cyan-400 to-purple-500 rounded-full mb-4"></div>
+                <p class="text-slate-400">金融、医疗、制造、零售成为AI应用四大核心领域</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+                <div class="glass-card">
+                    <h3 class="text-lg font-semibold mb-4 text-cyan-400">全球AI应用市场规模 (2024)</h3>
+                    <canvas id="applicationChart" height="280"></canvas>
+                    <div class="text-slate-500 text-xs mt-4">数据来源: IDC, Gartner 2024</div>
+                </div>
+                
+                <div class="space-y-4">
+                    <div class="data-card">
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-cyan-400 font-medium">金融科技</span>
+                            <span class="text-2xl font-bold font-tech">$2,170亿</span>
+                        </div>
+                        <div class="w-full bg-slate-700 rounded-full h-2 mb-2">
+                            <div class="bg-gradient-to-r from-cyan-400 to-blue-500 h-2 rounded-full" style="width: 100%"></div>
+                        </div>
+                        <p class="text-slate-400 text-sm">年增长率34.5%，智能风控、算法交易、智能投顾</p>
+                    </div>
+                    
+                    <div class="data-card">
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-purple-400 font-medium">医疗健康</span>
+                            <span class="text-2xl font-bold font-tech">$1,870亿</span>
+                        </div>
+                        <div class="w-full bg-slate-700 rounded-full h-2 mb-2">
+                            <div class="bg-gradient-to-r from-purple-400 to-pink-500 h-2 rounded-full" style="width: 86%"></div>
+                        </div>
+                        <p class="text-slate-400 text-sm">年增长率43.5%，远程诊断、药物研发、精准医疗</p>
+                    </div>
+                    
+                    <div class="data-card">
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-amber-400 font-medium">智能制造</span>
+                            <span class="text-2xl font-bold font-tech">$1,500亿</span>
+                        </div>
+                        <div class="w-full bg-slate-700 rounded-full h-2 mb-2">
+                            <div class="bg-gradient-to-r from-amber-400 to-orange-500 h-2 rounded-full" style="width: 69%"></div>
+                        </div>
+                        <p class="text-slate-400 text-sm">智能工厂、预测性维护、质量检测</p>
+                    </div>
+                    
+                    <div class="data-card">
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-green-400 font-medium">零售电商</span>
+                            <span class="text-2xl font-bold font-tech">$980亿</span>
+                        </div>
+                        <div class="w-full bg-slate-700 rounded-full h-2 mb-2">
+                            <div class="bg-gradient-to-r from-green-400 to-emerald-500 h-2 rounded-full" style="width: 45%"></div>
+                        </div>
+                        <p class="text-slate-400 text-sm">智能推荐、供应链优化、客服自动化</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="glass-card">
+                <h3 class="text-lg font-semibold mb-4 text-amber-400">AI应用渗透率与增长潜力</h3>
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                    <div class="text-center p-4 bg-slate-800/30 rounded-xl">
+                        <div class="text-4xl font-bold font-tech text-cyan-400 mb-2">38%</div>
+                        <div class="text-slate-400 text-sm">金融服务AI渗透率</div>
+                        <div class="text-slate-500 text-xs mt-1">行业领先</div>
+                    </div>
+                    <div class="text-center p-4 bg-slate-800/30 rounded-xl">
+                        <div class="text-4xl font-bold font-tech text-purple-400 mb-2">25%</div>
+                        <div class="text-slate-400 text-sm">医疗健康AI渗透率</div>
+                        <div class="text-slate-500 text-xs mt-1">增长最快</div>
+                    </div>
+                    <div class="text-center p-4 bg-slate-800/30 rounded-xl">
+                        <div class="text-4xl font-bold font-tech text-amber-400 mb-2">22%</div>
+                        <div class="text-slate-400 text-sm">制造业AI渗透率</div>
+                        <div class="text-slate-500 text-xs mt-1">潜力巨大</div>
+                    </div>
+                    <div class="text-center p-4 bg-slate-800/30 rounded-xl">
+                        <div class="text-4xl font-bold font-tech text-green-400 mb-2">30%</div>
+                        <div class="text-slate-400 text-sm">零售电商AI渗透率</div>
+                        <div class="text-slate-500 text-xs mt-1">应用成熟</div>
+                    </div>
+                </div>
+                <div class="text-slate-500 text-xs mt-4">数据来源: McKinsey Global Survey 2024</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 7: Market Trends -->
+    <section class="slide" id="slide-7">
+        <div class="max-w-7xl mx-auto w-full">
+            <div class="mb-8">
+                <h2 class="text-4xl font-bold mb-4">市场发展趋势与热点赛道</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-cyan-400 to-purple-500 rounded-full mb-4"></div>
+                <p class="text-slate-400">资本从"技术验证"转向"商业闭环"，应用场景持续深化</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+                <div class="glass-card">
+                    <h3 class="text-lg font-semibold mb-4 text-cyan-400">AI融资轮次平均规模变化</h3>
+                    <canvas id="fundingRoundChart" height="260"></canvas>
+                    <div class="text-slate-500 text-xs mt-4">数据来源: S&P Global Market Intelligence 2024</div>
+                </div>
+                
+                <div class="glass-card">
+                    <h3 class="text-lg font-semibold mb-4 text-purple-400">2024年AI热点赛道融资占比</h3>
+                    <canvas id="hotSectorChart" height="260"></canvas>
+                    <div class="text-slate-500 text-xs mt-4">数据来源: CB Insights 2024</div>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="data-card">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-12 h-12 rounded-xl bg-cyan-500/20 flex items-center justify-center">
+                            <svg class="w-6 h-6 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+                        </div>
+                        <h4 class="font-medium text-lg">基础设施层</h4>
+                    </div>
+                    <div class="text-3xl font-bold font-tech text-cyan-400 mb-2">$260亿</div>
+                    <p class="text-slate-400 text-sm mb-3">2024年投资增长近4倍</p>
+                    <ul class="text-slate-400 text-sm space-y-1">
+                        <li>• GPU云服务提供商</li>
+                        <li>• AI芯片制造商</li>
+                        <li>• 数据中心建设</li>
+                    </ul>
+                </div>
+                
+                <div class="data-card">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-12 h-12 rounded-xl bg-purple-500/20 flex items-center justify-center">
+                            <svg class="w-6 h-6 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path></svg>
+                        </div>
+                        <h4 class="font-medium text-lg">应用层</h4>
+                    </div>
+                    <div class="text-3xl font-bold font-tech text-purple-400 mb-2">$300亿+</div>
+                    <p class="text-slate-400 text-sm mb-3">基础模型与垂直应用</p>
+                    <ul class="text-slate-400 text-sm space-y-1">
+                        <li>• 大语言模型</li>
+                        <li>• 行业垂直应用</li>
+                        <li>• AI Agent平台</li>
+                    </ul>
+                </div>
+                
+                <div class="data-card">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-12 h-12 rounded-xl bg-pink-500/20 flex items-center justify-center">
+                            <svg class="w-6 h-6 text-pink-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        </div>
+                        <h4 class="font-medium text-lg">新兴赛道</h4>
+                    </div>
+                    <div class="text-3xl font-bold font-tech text-pink-400 mb-2">高增长</div>
+                    <p class="text-slate-400 text-sm mb-3">年增长率超50%</p>
+                    <ul class="text-slate-400 text-sm space-y-1">
+                        <li>• 具身智能/机器人</li>
+                        <li>• AI医疗诊断</li>
+                        <li>• 自动驾驶</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 8: Growth Opportunities -->
+    <section class="slide" id="slide-8">
+        <div class="max-w-7xl mx-auto w-full">
+            <div class="mb-8">
+                <h2 class="text-4xl font-bold mb-4">潜在增长机会与前景展望</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-cyan-400 to-purple-500 rounded-full mb-4"></div>
+                <p class="text-slate-400">2025-2030年AI市场将持续高速增长，复合年增长率超30%</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+                <div class="glass-card">
+                    <h3 class="text-lg font-semibold mb-4 text-cyan-400">全球AI市场规模预测 (2024-2029)</h3>
+                    <canvas id="forecastChart" height="280"></canvas>
+                    <div class="text-slate-500 text-xs mt-4">数据来源: IDC《全球人工智能和生成式人工智能支出指南》</div>
+                </div>
+                
+                <div class="space-y-4">
+                    <div class="data-card border-l-4 border-cyan-400">
+                        <h4 class="font-medium text-cyan-400 mb-2">企业级AI应用爆发</h4>
+                        <p class="text-slate-400 text-sm">从消费级转向企业级应用，B端市场成为主战场。企业数字化转型需求推动AI在财务、营销、HR等职能部门的深度渗透。</p>
+                        <div class="mt-3 flex items-center gap-2">
+                            <span class="px-2 py-1 bg-cyan-500/20 rounded text-cyan-400 text-xs">高确定性</span>
+                            <span class="px-2 py-1 bg-green-500/20 rounded text-green-400 text-xs">高增长</span>
+                        </div>
+                    </div>
+                    
+                    <div class="data-card border-l-4 border-purple-400">
+                        <h4 class="font-medium text-purple-400 mb-2">AI Agent生态成熟</h4>
+                        <p class="text-slate-400 text-sm">智能体技术从实验走向生产环境，能够执行复杂业务流程的AI Agent将成为企业标配，自动化水平大幅提升。</p>
+                        <div class="mt-3 flex items-center gap-2">
+                            <span class="px-2 py-1 bg-purple-500/20 rounded text-purple-400 text-xs">技术突破</span>
+                            <span class="px-2 py-1 bg-amber-500/20 rounded text-amber-400 text-xs">新兴机会</span>
+                        </div>
+                    </div>
+                    
+                    <div class="data-card border-l-4 border-pink-400">
+                        <h4 class="font-medium text-pink-400 mb-2">边缘AI与端侧智能</h4>
+                        <p class="text-slate-400 text-sm">模型小型化技术成熟，AI能力向边缘设备迁移。智能手机、IoT设备、汽车等终端将成为AI应用新载体。</p>
+                        <div class="mt-3 flex items-center gap-2">
+                            <span class="px-2 py-1 bg-pink-500/20 rounded text-pink-400 text-xs">硬件创新</span>
+                            <span class="px-2 py-1 bg-blue-500/20 rounded text-blue-400 text-xs">普惠化</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="glass-card">
+                <h3 class="text-lg font-semibold mb-4 text-amber-400">关键成功因素与投资建议</h3>
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                    <div class="p-4 bg-slate-800/30 rounded-xl">
+                        <div class="w-10 h-10 rounded-lg bg-cyan-500/20 flex items-center justify-center mb-3">
+                            <span class="text-cyan-400 font-bold">1</span>
+                        </div>
+                        <h4 class="font-medium mb-2">数据优势</h4>
+                        <p class="text-slate-400 text-sm">拥有高质量行业数据的企业将构建护城河</p>
+                    </div>
+                    <div class="p-4 bg-slate-800/30 rounded-xl">
+                        <div class="w-10 h-10 rounded-lg bg-purple-500/20 flex items-center justify-center mb-3">
+                            <span class="text-purple-400 font-bold">2</span>
+                        </div>
+                        <h4 class="font-medium mb-2">场景落地</h4>
+                        <p class="text-slate-400 text-sm">关注能够产生明确ROI的垂直应用场景</p>
+                    </div>
+                    <div class="p-4 bg-slate-800/30 rounded-xl">
+                        <div class="w-10 h-10 rounded-lg bg-pink-500/20 flex items-center justify-center mb-3">
+                            <span class="text-pink-400 font-bold">3</span>
+                        </div>
+                        <h4 class="font-medium mb-2">算力基建</h4>
+                        <p class="text-slate-400 text-sm">AI芯片、云服务、数据中心等基础设施持续受益</p>
+                    </div>
+                    <div class="p-4 bg-slate-800/30 rounded-xl">
+                        <div class="w-10 h-10 rounded-lg bg-amber-500/20 flex items-center justify-center mb-3">
+                            <span class="text-amber-400 font-bold">4</span>
+                        </div>
+                        <h4 class="font-medium mb-2">合规能力</h4>
+                        <p class="text-slate-400 text-sm">AI治理与合规将成为企业核心竞争力</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 9: Data Sources -->
+    <section class="slide" id="slide-9">
+        <div class="max-w-7xl mx-auto w-full">
+            <div class="mb-8">
+                <h2 class="text-4xl font-bold mb-4">数据来源与参考文献</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-cyan-400 to-purple-500 rounded-full mb-4"></div>
+                <p class="text-slate-400">本报告数据来源于权威行业研究机构公开发布的研究报告</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="glass-card">
+                    <h3 class="text-lg font-semibold mb-4 text-cyan-400">国际权威报告</h3>
+                    <div class="space-y-4">
+                        <div class="p-4 bg-slate-800/30 rounded-xl">
+                            <div class="font-medium text-white mb-1">Stanford HAI AI Index Report 2025</div>
+                            <div class="text-slate-400 text-sm">斯坦福大学以人为本人工智能研究所</div>
+                            <div class="text-slate-500 text-xs mt-1">涵盖全球AI投资、模型性能、研发趋势等核心数据</div>
+                        </div>
+                        <div class="p-4 bg-slate-800/30 rounded-xl">
+                            <div class="font-medium text-white mb-1">IDC Global AI and GenAI Spending Guide</div>
+                            <div class="text-slate-400 text-sm">国际数据公司(IDC)</div>
+                            <div class="text-slate-500 text-xs mt-1">全球AI市场规模预测与支出分析</div>
+                        </div>
+                        <div class="p-4 bg-slate-800/30 rounded-xl">
+                            <div class="font-medium text-white mb-1">S&P Global Market Intelligence</div>
+                            <div class="text-slate-400 text-sm">标普全球市场情报</div>
+                            <div class="text-slate-500 text-xs mt-1">生成式AI投融资数据分析</div>
+                        </div>
+                        <div class="p-4 bg-slate-800/30 rounded-xl">
+                            <div class="font-medium text-white mb-1">CB Insights State of AI Report 2024</div>
+                            <div class="text-slate-400 text-sm">CB Insights</div>
+                            <div class="text-slate-500 text-xs mt-1">全球AI创业投资与独角兽分析</div>
+                        </div>
+                        <div class="p-4 bg-slate-800/30 rounded-xl">
+                            <div class="font-medium text-white mb-1">KPMG Venture Pulse Q4 2024</div>
+                            <div class="text-slate-400 text-sm">毕马威</div>
+                            <div class="text-slate-500 text-xs mt-1">全球风险投资趋势分析</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="glass-card">
+                    <h3 class="text-lg font-semibold mb-4 text-purple-400">国内权威报告</h3>
+                    <div class="space-y-4">
+                        <div class="p-4 bg-slate-800/30 rounded-xl">
+                            <div class="font-medium text-white mb-1">《2024全球数字经济白皮书》</div>
+                            <div class="text-slate-400 text-sm">中国信息通信研究院</div>
+                            <div class="text-slate-500 text-xs mt-1">全球AI企业分布、独角兽统计</div>
+                        </div>
+                        <div class="p-4 bg-slate-800/30 rounded-xl">
+                            <div class="font-medium text-white mb-1">《2025人工智能发展白皮书》</div>
+                            <div class="text-slate-400 text-sm">深圳市人工智能行业协会</div>
+                            <div class="text-slate-500 text-xs mt-1">中国AI产业发展现状与趋势</div>
+                        </div>
+                        <div class="p-4 bg-slate-800/30 rounded-xl">
+                            <div class="font-medium text-white mb-1">中国AI产业规模测算成果</div>
+                            <div class="text-slate-400 text-sm">中国信息通信研究院</div>
+                            <div class="text-slate-500 text-xs mt-1">2024年中国AI产业规模超9000亿元</div>
+                        </div>
+                        <div class="p-4 bg-slate-800/30 rounded-xl">
+                            <div class="font-medium text-white mb-1">《2024年度AI十大趋势报告》</div>
+                            <div class="text-slate-400 text-sm">量子位智库</div>
+                            <div class="text-slate-500 text-xs mt-1">AI技术趋势与产业格局分析</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="glass-card mt-6">
+                <h3 class="text-lg font-semibold mb-4 text-amber-400">数据说明</h3>
+                <div class="text-slate-400 text-sm space-y-2">
+                    <p>1. 本报告数据主要来源于2024-2025年发布的行业研究报告，数据截止时间因报告而异。</p>
+                    <p>2. 不同机构统计口径可能存在差异，投资数据通常包括风险投资、私募股权、并购等多种类型。</p>
+                    <p>3. AI企业统计标准包括以AI为核心业务的企业，以及积极应用AI技术的传统企业。</p>
+                    <p>4. 市场规模预测基于各研究机构的模型和假设，实际发展可能存在偏差。</p>
+                    <p>5. 报告中的增长率计算基于各数据源提供的历年数据。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 10: Thank You -->
+    <section class="slide" id="slide-10">
+        <div class="absolute inset-0 overflow-hidden">
+            <div class="absolute top-0 left-0 w-full h-full">
+                <div class="absolute top-1/3 left-1/3 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl"></div>
+                <div class="absolute bottom-1/3 right-1/3 w-96 h-96 bg-purple-500/10 rounded-full blur-3xl"></div>
+            </div>
+        </div>
+        
+        <div class="relative z-10 max-w-4xl mx-auto text-center">
+            <h2 class="text-6xl font-bold mb-6">
+                <span class="gradient-text">谢谢观看</span>
+            </h2>
+            <p class="text-2xl text-slate-400 mb-12">Thank You</p>
+            
+            <div class="glass-card inline-block">
+                <div class="text-left">
+                    <div class="text-slate-400 text-sm mb-2">报告主题</div>
+                    <div class="text-white font-medium mb-4">全球AI行业市场增长数据分析 (2022-2024)</div>
+                    
+                    <div class="text-slate-400 text-sm mb-2">报告日期</div>
+                    <div class="text-white font-medium mb-4">2026年3月</div>
+                    
+                    <div class="text-slate-400 text-sm mb-2">核心结论</div>
+                    <div class="text-white text-sm">全球AI投资持续高速增长，2024年达2523亿美元。生成式AI成为主流技术方向，企业级应用进入爆发期。中美技术差距快速缩小，中国在应用场景落地方面具有优势。</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Navigation -->
+    <div class="fixed bottom-8 left-1/2 transform -translate-x-1/2 z-50">
+        <div class="glass-card px-6 py-3 flex items-center gap-4">
+            <button onclick="prevSlide()" class="p-2 rounded-lg hover:bg-white/10 transition-colors">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+            </button>
+            <span id="slideIndicator" class="text-sm font-medium">1 / 10</span>
+            <button onclick="nextSlide()" class="p-2 rounded-lg hover:bg-white/10 transition-colors">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // Slide Navigation
+        let currentSlide = 1;
+        const totalSlides = 10;
+
+        function updateSlideIndicator() {
+            document.getElementById('slideIndicator').textContent = `${currentSlide} / ${totalSlides}`;
+        }
+
+        function goToSlide(n) {
+            if (n >= 1 && n <= totalSlides) {
+                currentSlide = n;
+                document.getElementById(`slide-${n}`).scrollIntoView({ behavior: 'smooth' });
+                updateSlideIndicator();
+            }
+        }
+
+        function nextSlide() {
+            goToSlide(currentSlide + 1);
+        }
+
+        function prevSlide() {
+            goToSlide(currentSlide - 1);
+        }
+
+        // Keyboard navigation
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight' || e.key === 'ArrowDown' || e.key === ' ') {
+                nextSlide();
+            } else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
+                prevSlide();
+            }
+        });
+
+        // Chart.js Defaults
+        Chart.defaults.color = '#94a3b8';
+        Chart.defaults.borderColor = 'rgba(148, 163, 184, 0.1)';
+        Chart.defaults.font.family = "'Noto Sans SC', sans-serif";
+
+        // Investment Chart
+        const investmentCtx = document.getElementById('investmentChart').getContext('2d');
+        new Chart(investmentCtx, {
+            type: 'line',
+            data: {
+                labels: ['2022', '2023', '2024'],
+                datasets: [{
+                    label: '全球AI投资总额 (十亿美元)',
+                    data: [189.6, 201.0, 252.3],
+                    borderColor: '#06b6d4',
+                    backgroundColor: 'rgba(6, 182, 212, 0.1)',
+                    borderWidth: 3,
+                    fill: true,
+                    tension: 0.4
+                }, {
+                    label: '私人投资',
+                    data: [91.2, 72.2, 104.3],
+                    borderColor: '#8b5cf6',
+                    backgroundColor: 'rgba(139, 92, 246, 0.1)',
+                    borderWidth: 3,
+                    fill: true,
+                    tension: 0.4
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'bottom'
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        grid: {
+                            color: 'rgba(148, 163, 184, 0.1)'
+                        }
+                    }
+                }
+            }
+        });
+
+        // Country Chart
+        const countryCtx = document.getElementById('countryChart').getContext('2d');
+        new Chart(countryCtx, {
+            type: 'bar',
+            data: {
+                labels: ['美国', '中国', '英国', '以色列', '加拿大', '其他'],
+                datasets: [{
+                    label: '私人AI投资 (十亿美元)',
+                    data: [109.1, 9.3, 4.5, 1.5, 1.5, 15.4],
+                    backgroundColor: [
+                        '#3b82f6',
+                        '#ef4444',
+                        '#8b5cf6',
+                        '#10b981',
+                        '#f59e0b',
+                        '#6b7280'
+                    ],
+                    borderRadius: 8
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        display: false
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true
+                    }
+                }
+            }
+        });
+
+        // Enterprise Chart
+        const enterpriseCtx = document.getElementById('enterpriseChart').getContext('2d');
+        new Chart(enterpriseCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['美国 34%', '中国 15%', '英国 7%', '以色列 5%', '加拿大 4%', '其他 35%'],
+                datasets: [{
+                    data: [34, 15, 7, 5, 4, 35],
+                    backgroundColor: [
+                        '#3b82f6',
+                        '#ef4444',
+                        '#8b5cf6',
+                        '#10b981',
+                        '#f59e0b',
+                        '#6b7280'
+                    ],
+                    borderWidth: 0
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'right'
+                    }
+                }
+            }
+        });
+
+        // GenAI Chart
+        const genaiCtx = document.getElementById('genaiChart').getContext('2d');
+        new Chart(genaiCtx, {
+            type: 'bar',
+            data: {
+                labels: ['2022', '2023', '2024'],
+                datasets: [{
+                    label: '生成式AI投资 (十亿美元)',
+                    data: [4.0, 29.0, 56.0],
+                    backgroundColor: [
+                        'rgba(6, 182, 212, 0.6)',
+                        'rgba(139, 92, 246, 0.6)',
+                        'rgba(236, 72, 153, 0.8)'
+                    ],
+                    borderColor: [
+                        '#06b6d4',
+                        '#8b5cf6',
+                        '#ec4899'
+                    ],
+                    borderWidth: 2,
+                    borderRadius: 8
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        display: false
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true
+                    }
+                }
+            }
+        });
+
+        // Application Chart
+        const applicationCtx = document.getElementById('applicationChart').getContext('2d');
+        new Chart(applicationCtx, {
+            type: 'bar',
+            data: {
+                labels: ['金融科技', '医疗健康', '智能制造', '零售电商', '自动驾驶', '其他'],
+                datasets: [{
+                    label: '市场规模 (十亿美元)',
+                    data: [217, 187, 150, 98, 65, 120],
+                    backgroundColor: [
+                        'rgba(6, 182, 212, 0.8)',
+                        'rgba(139, 92, 246, 0.8)',
+                        'rgba(245, 158, 11, 0.8)',
+                        'rgba(16, 185, 129, 0.8)',
+                        'rgba(239, 68, 68, 0.8)',
+                        'rgba(107, 114, 128, 0.8)'
+                    ],
+                    borderRadius: 8
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                indexAxis: 'y',
+                plugins: {
+                    legend: {
+                        display: false
+                    }
+                },
+                scales: {
+                    x: {
+                        beginAtZero: true
+                    }
+                }
+            }
+        });
+
+        // Funding Round Chart
+        const fundingRoundCtx = document.getElementById('fundingRoundChart').getContext('2d');
+        new Chart(fundingRoundCtx, {
+            type: 'line',
+            data: {
+                labels: ['2022', '2023', '2024'],
+                datasets: [{
+                    label: '平均融资轮规模 (百万美元)',
+                    data: [33, 133, 407],
+                    borderColor: '#ec4899',
+                    backgroundColor: 'rgba(236, 72, 153, 0.1)',
+                    borderWidth: 3,
+                    fill: true,
+                    tension: 0.4
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'bottom'
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true
+                    }
+                }
+            }
+        });
+
+        // Hot Sector Chart
+        const hotSectorCtx = document.getElementById('hotSectorChart').getContext('2d');
+        new Chart(hotSectorCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['AI基础设施', '基础模型', 'AI Agent', '垂直应用', '具身智能', '其他'],
+                datasets: [{
+                    data: [26, 24, 20, 18, 8, 4],
+                    backgroundColor: [
+                        '#06b6d4',
+                        '#8b5cf6',
+                        '#ec4899',
+                        '#10b981',
+                        '#f59e0b',
+                        '#6b7280'
+                    ],
+                    borderWidth: 0
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'right'
+                    }
+                }
+            }
+        });
+
+        // Forecast Chart
+        const forecastCtx = document.getElementById('forecastChart').getContext('2d');
+        new Chart(forecastCtx, {
+            type: 'line',
+            data: {
+                labels: ['2024', '2025', '2026', '2027', '2028', '2029'],
+                datasets: [{
+                    label: '全球AI IT总投资 (十亿美元)',
+                    data: [315.9, 420, 550, 720, 920, 1261.9],
+                    borderColor: '#06b6d4',
+                    backgroundColor: 'rgba(6, 182, 212, 0.1)',
+                    borderWidth: 3,
+                    fill: true,
+                    tension: 0.4
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'bottom'
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: false
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
