@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "title": "欢迎来到我的博客",
+    "content": "这是我的第一篇博客文章！我很高兴能分享我的想法和经验。",
+    "author": "博主",
+    "createdAt": "2026-03-19T07:01:23.566Z"
+  },
+  {
+    "id": 2,
+    "title": "Node.js 入门指南",
+    "content": "Node.js 是一个基于 Chrome V8 引擎的 JavaScript 运行时环境。它允许你在服务器端运行 JavaScript 代码。",
+    "author": "博主",
+    "createdAt": "2026-03-18T07:01:23.566Z"
+  }
+]

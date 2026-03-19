@@ -1,0 +1,26 @@
+<%- include('header', { title: '首页 - 我的博客' }) %>
+
+    <section class="posts">
+        <h2 class="section-title">最新文章</h2>
+        <% if (posts.length === 0) { %>
+            <p class="no-posts">暂无文章，<a href="/posts/new">来写第一篇吧</a>！</p>
+        <% } else { %>
+            <div class="post-list">
+                <% posts.forEach(post => { %>
+                    <article class="post-card">
+                        <h3 class="post-title">
+                            <a href="/posts/<%= post.id %>"><%= post.title %></a>
+                        </h3>
+                        <div class="post-meta">
+                            <span class="author"><%= post.author %></span>
+                            <span class="date"><%= new Date(post.createdAt).toLocaleString('zh-CN') %></span>
+                        </div>
+                        <p class="post-excerpt"><%= post.content.substring(0, 150) %><%= post.content.length > 150 ? '...' : '' %></p>
+                        <a href="/posts/<%= post.id %>" class="read-more">阅读更多 →</a>
+                    </article>
+                <% }) %>
+            </div>
+        <% } %>
+    </section>
+
+<%- include('footer') %>

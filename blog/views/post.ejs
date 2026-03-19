@@ -1,0 +1,24 @@
+<%- include('header', { title: post.title + ' - 我的博客' }) %>
+
+    <article class="post-detail">
+        <h2 class="post-detail-title"><%= post.title %></h2>
+        <div class="post-detail-meta">
+            <span class="author">作者: <%= post.author %></span>
+            <span class="date">发布于: <%= new Date(post.createdAt).toLocaleString('zh-CN') %></span>
+            <% if (post.updatedAt) { %>
+                <span class="updated">更新于: <%= new Date(post.updatedAt).toLocaleString('zh-CN') %></span>
+            <% } %>
+        </div>
+        <div class="post-detail-content">
+            <%= post.content.split('\n').map(line => line ? `<p>${line}</p>` : '').join('') %>
+        </div>
+        <div class="post-actions">
+            <a href="/posts/<%= post.id %>/edit" class="btn btn-edit">编辑</a>
+            <form action="/posts/<%= post.id %>/delete" method="POST" class="delete-form">
+                <button type="submit" class="btn btn-delete" onclick="return confirm('确定要删除这篇文章吗？')">删除</button>
+            </form>
+            <a href="/" class="btn btn-back">返回首页</a>
+        </div>
+    </article>
+
+<%- include('footer') %>
